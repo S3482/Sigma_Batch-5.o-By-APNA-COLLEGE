@@ -1,0 +1,40 @@
+#Signup{
+    height: 500px;
+    width: 400px;
+    border: 1px slategray solid;
+    background-color: rgb(238, 238, 232);
+    text-align: center;
+    margin-left: 35%;
+    margin-top: 5%;
+}
+body{
+    background-color: rgb(23, 17, 17);
+}
+h3{
+    text-align: center;
+}
+
+input{
+    display: block;
+    content: normal;
+    padding:4px;
+    margin-left:120px;
+    margin-bottom: 10px;
+}
+
+button{
+    height: 27.8px;
+    width: 175px;
+    border-radius: 2%;
+    margin-left: 16px;
+    margin-top: 1px;
+    background-color: rgb(14, 14, 243);
+    border: none;
+    text-align:center;
+}
+p{
+    margin-top: 1px;
+}
+h6{
+    margin-top: 2px;
+}

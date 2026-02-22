@@ -1,0 +1,19 @@
+*{
+    font-family: 'Courier New';
+}
+h1{
+    color: #1b74e4;
+}
+#searchbtn{
+    background: black;
+    color: white;
+}
+.userbtn{
+    background: aqua;
+}
+/* div[id="myId"] p{
+    color: green;
+} */
+#myId p{
+    color:red
+}

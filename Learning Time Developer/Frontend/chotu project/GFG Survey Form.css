@@ -1,0 +1,24 @@
+div{
+    height: 400px;
+   text-align: center;
+    background-color: rgba(203, 239, 239,0.5);
+}
+h2{
+    background-color: blueviolet;
+}
+/* #name{
+
+}
+#email{
+
+}
+#age{
+
+} */
+p{
+    /* margin-top: 100px; */
+    background-color: rgb(234, 131, 131);
+}
+#option{
+    display: inline;
+}

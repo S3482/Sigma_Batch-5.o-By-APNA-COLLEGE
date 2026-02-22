@@ -1,0 +1,27 @@
+
+
+div{
+    height: 700px;
+    width: 400px;
+    box-shadow: 5px 5px 5px 5px #000000;
+    border-radius: 5px;
+    text-align: center;
+    margin-left: 30%;
+    padding: 10px;
+    
+}
+.nav-bar{
+    background-color: blueviolet;
+    height: 130px;
+    
+}
+.main{
+    background-color: white;
+    height: 500px;
+}
+.footer{
+    background-color: blueviolet;
+    height: 70px;
+    
+    
+}

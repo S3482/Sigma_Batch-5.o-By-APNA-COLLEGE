@@ -1,0 +1,31 @@
+body{
+    color: aqua;
+    background-color: rgb(10, 8, 8);
+}
+#LoginPage{
+    width: 300px;
+    height: 170px;
+    text-align: center;
+    background-color: rgb(57, 76, 76);
+    margin-left: 35%;
+    margin-top: 20%;
+    border: 2px;
+    border-color: aliceblue;
+    border-radius: 50%;
+        
+}
+#main{
+    color: blueviolet;
+    padding-bottom: 20px;
+    text-align: center;
+}
+#username{
+    margin-bottom: 20px;
+}
+button{
+    color: aqua;
+    background-color: rgb(60, 77, 77);
+    text-align: center;
+    margin-right: 4px;
+    margin-top: 6px;
+}
